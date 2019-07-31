@@ -54,7 +54,3 @@ GitHub: _[Zoroaster](https://github.com/artdecocode/zoroaster)_
 <br/>
 
 > Currently, a macro can only be defined in the same file as its usage. Also, in future, macros will improve my allowing to use named placeholders.
-
-<p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/0.svg]]
-</a></p>
