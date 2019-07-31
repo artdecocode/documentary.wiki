@@ -4,6 +4,8 @@ When placing examples, it is important to show the output that they produce. Thi
 %[/!_]FORK(-lang)? module ...args%
 ```
 
+Listing [[examples|Embed-Examples]] and forking source code in documentation, gives another layer of **Quality Assurance** of the program, since after the compilation of the README file, any errors due to introduced changes to the source code will appear there. In fact, in some cases, documentation-driven development can even substitute tests.
+
 ## On This Page
 
 <a name="table-of-contents"></a>
