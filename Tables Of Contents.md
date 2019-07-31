@@ -66,8 +66,6 @@ will [focus](####) on the exact page.
 _the table of contents below will be generated_:
 
 ```markdown
-<a name="table-of-contents"></a>
-
 - [Introduction](#introduction)
   * [tables of contents](#tables-of-contents)
   * [section breaks](#section-breaks)
