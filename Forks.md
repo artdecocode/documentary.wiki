@@ -94,7 +94,8 @@ It works exactly the same as `%FORK%` but will print the output of the process's
   <td>
 
 ```markdown
-In case of an error, the program will print:
+In case of an error,
+the program will print:
 
 %FORKERR-fs example/fork/fork-stderr%
 ```
@@ -104,7 +105,7 @@ In case of an error, the program will print:
 
 ```js
 // Notify of an error.
-console.error('An error has occurred.')
+console.error('Runtime error!')
 ```
   </td>
  </tr>
@@ -114,11 +115,12 @@ console.error('An error has occurred.')
  <tr>
  <td colspan="2">
 
-````
-In case of an error, the program will print:
+````markdown
+In case of an error,
+the program will print:
 
 ```fs
-An error has occurred.
+Runtime error!
 ```
 ````
  </td>
