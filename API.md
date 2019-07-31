@@ -4,7 +4,7 @@ The programmatic use of _Documentary_ is intended for developers who want to use
 
 `Toc` is a transform stream which can generate a table of contents for incoming markdown data. For every title that the transform sees, it will push the appropriate level of the table of contents.
 
-## `TocConfig` Type
+### `TocConfig` Type
 
 When creating a new `Toc` instance, it will accept the following configuration object.
 <table>
