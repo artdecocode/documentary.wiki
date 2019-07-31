@@ -68,6 +68,8 @@ import Catchment from 'catchment'
 ```
 ````
 
+Note how the `../src` import path was renamed into `documentary`. This makes documentation more user-friendly to the readers who can just copy-paste code.
+
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
 </a></p>
@@ -75,6 +77,10 @@ import Catchment from 'catchment'
 ## Partial Examples
 
 Whenever only a part of an example needs to be shown (but the full code is still needed to be able to run it), _Documentary_ allows to use `start` and `end` comments to specify which part to print to the documentation. It will also make sure to adjust the indentation appropriately.
+
+<table>
+<tr><th>Example Source</th><th>Embedded As</th></tr>
+<tr><td>
 
 ```js
 import documentary from '../src'
@@ -86,7 +92,11 @@ import Catchment from 'catchment'
   /* end example */
 })()
 ```
+</td>
+<td>
 
 ```js
 await documentary()
 ```
+</td></tr>
+</table>
