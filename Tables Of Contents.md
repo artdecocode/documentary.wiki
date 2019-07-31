@@ -9,6 +9,10 @@ Table of contents are useful for navigation in a README document. When a `%TOC%`
   * [Auto Level TOC Titles](#auto-level-toc-titles)
 - [Specific Level TOC Titles](#specific-level-toc-titles)
 
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/0.svg]]
+</a></p>
+
 By default, top level `h1` headers written with `#` are ignored, but they can be added by passing `-h1` [CLI argument](#h1-in-toc).
 
 When the page does not contain `Table Of Contents` heading at any level, the `<a name="table-of-contents"></a>` line will be added to generated documentation, so that it can be jumped to from [[Section Breaks]].
@@ -24,7 +28,7 @@ _Example of generated table of contents:_
 ```
 
 <p align="center"><a href="#table-of-contents">
-[[/.documentary/section-breaks/0.svg]]
+[[/.documentary/section-breaks/1.svg]]
 </a></p>
 
 ## TOC Titles
