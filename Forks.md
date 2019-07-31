@@ -160,12 +160,12 @@ With the <kbd>/</kbd> prefix in the FORK command, all absolute paths that contai
 This can help with documenting errors or other code that prints absolute paths in a nimble way.
 
 ```js
-example/fork/absolute.js:1
-(function (exports, require, module, __filename, __dirname) { throw new Error('test')
-                                                              ^
+example/fork/absolute.js:2
+throw err
+^
 
 Error: test
-    at Object.<anonymous> (example/fork/absolute.js:1:69)
+    at Object.<anonymous> (example/fork/absolute.js:1:75)
     at Module._compile (module.js:653:30)
     at Object.Module._extensions..js (module.js:664:10)
     at Module.load (module.js:566:32)
