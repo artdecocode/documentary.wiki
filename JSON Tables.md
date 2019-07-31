@@ -47,7 +47,7 @@ Whenever there's a pattern for presenting data in a table, such as that input fi
 
 ````markdown
 %TABLE-MACRO Company
-  <a href="$2">[[images/logos/$3|$1 Logo]]</a>, $4, $5\, $6
+  <a href="$2">[[images/logos/$3\|alt=$1 Logo]]</a>, $4, $5\, $6
 %
 
 ```table Company
@@ -62,17 +62,16 @@ Whenever there's a pattern for presenting data in a table, such as that input fi
 ````
 
 ```markdown
-|                             Company                             |                     Tag Line                      | Evaluation & Exit |
-| --------------------------------------------------------------- | ------------------------------------------------- | ----------------- |
-| <a href="https://vwo.com">![VWO Logo](images/logos/vwo.png)</a> | A/B Testing and Conversion Optimization Platform™ | $10m, 2018        |
+|                               Company                                |                     Tag Line                      | Evaluation & Exit |
+| -------------------------------------------------------------------- | ------------------------------------------------- | ----------------- |
+| <a href="https://vwo.com">[[images/logos/vwo.png\|alt=VWO Logo]]</a> | A/B Testing and Conversion Optimization Platform™ | $10m, 2018        |
 ```
 
 The values in the macro need to be separated with `,` which allows to substitute them into the correct column of the table row. When a `,` needs to be used as part of the column in the macro, it can be escaped with `\` such as `\,` as shown in the last column of the example.
 
-|                             Company                             |                     Tag Line                      | Evaluation & Exit |
-| --------------------------------------------------------------- | ------------------------------------------------- | ----------------- |
-| <a href="https://vwo.com">[[images/logos/vwo.png|VWO Logo]]</a> | A/B Testing and Conversion Optimization Platform™ | $10m, 2018        |
-
+|                               Company                                |                     Tag Line                      | Evaluation & Exit |
+| -------------------------------------------------------------------- | ------------------------------------------------- | ----------------- |
+| <a href="https://vwo.com">[[images/logos/vwo.png\|alt=VWO Logo]]</a> | A/B Testing and Conversion Optimization Platform™ | $10m, 2018        |
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/1.svg]]
 </a></p>
