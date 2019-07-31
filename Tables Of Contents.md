@@ -37,6 +37,36 @@ To be able to include a link to a specific position in the text (i.e., create an
 
 This feature can be useful when presenting some data in a table in a section, but wanting to include a link to each row in the table of contents so that the structure is immediately visible.
 
-**<a name="auto-level-toc-titles">Auto Level TOC Titles</a>**: by default, when the `[Heading](t)` toc-title is detected, it will appear on the next level of TOC, relative to non-toc-titles. E.g., specifying 2 toc-titles in the row won't lead to their nesting since their position is relative to the actual title written as `# Title` (or `<h1>Title</h1>`) in markdown.
+**<a name="auto-level-toc-titles">Auto Level TOC Titles</a>**: by default, when the `[Heading](t)` toc-title is detected, it will appear on the next level of TOC, relative to non-toc-titles. E.g., specifying 2 toc-titles in a row won't lead to their nesting since their position is relative to the actual title written as `# Title` (or `<h1>Title</h1>`) in markdown.
 
 **<a name="specific-level-toc-titles">Specific Level TOC Titles</a>**: if required, the level can be specified with a number of `#` symbols, such as `[Specific Level](##)`.
+
+_For example, with the following document_:
+
+```markdown
+# Hello World!
+
+_Documentary_ allows to create [tables of contents](t)
+that are used for navigation. It can also place visual
+separators known as [section breaks](t).
+
+## CLI
+
+To generate [wiki](t), use the `-W` command. With the
+addition of `--focus {Page}` (`-f`), only _Documentary_
+will [focus](####) on the exact page.
+
+<!-- using #### will make focus appear under wiki -->
+```
+
+_the table of contents below will be generated_:
+
+```markdown
+<a name="table-of-contents"></a>
+
+* [tables of contents](#tables-of-contents)
+* [section breaks](#section-breaks)
+- [CLI](#cli)
+  * [wiki](#wiki)
+    * [focus](#focus)
+```
