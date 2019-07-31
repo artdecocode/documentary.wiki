@@ -46,6 +46,10 @@ _For example, with the following document_:
 ```markdown
 # Hello World!
 
+Documentation generator written in Node.JS.
+
+## Introduction
+
 _Documentary_ allows to create [tables of contents](t)
 that are used for navigation. It can also place visual
 separators known as [section breaks](t).
@@ -64,8 +68,9 @@ _the table of contents below will be generated_:
 ```markdown
 <a name="table-of-contents"></a>
 
-* [tables of contents](#tables-of-contents)
-* [section breaks](#section-breaks)
+- [Introduction](#introduction)
+  * [tables of contents](#tables-of-contents)
+  * [section breaks](#section-breaks)
 - [CLI](#cli)
   * [wiki](#wiki)
     * [focus](#focus)
