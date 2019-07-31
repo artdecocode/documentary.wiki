@@ -1,11 +1,16 @@
 Table of contents are useful for navigation in a README document. When a `%TOC%` placeholder is found in files, it will be replaced with an extracted structure. Titles appearing in comments and code blocks will be skipped.
 
+## On This Page
+
 <a name="table-of-contents"></a>
 
+- [On This Page](#on-this-page)
 - [TOC Titles](#toc-titles)
 - [Level TOC Titles](#level-toc-titles)
 
 By default, top level `h1` headers written with `#` are ignored, but they can be added by passing `-h1` [CLI argument](#h1-in-toc).
+
+_Example of generated table of contents:_
 
 ```markdown
 - [Table Of Contents](#table-of-contents)
@@ -14,6 +19,10 @@ By default, top level `h1` headers written with `#` are ignored, but they can be
 - [API](#api)
 - [Copyright](#copyright)
 ```
+
+<p align="center"><a href="#table-of-contents">
+[[/.documentary/section-breaks/0.svg]]
+</a></p>
 
 ## TOC Titles
 
