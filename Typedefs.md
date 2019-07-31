@@ -1,5 +1,9 @@
 [_Typal_](https://artdecocode.com/typal/) is a package to manage JSDoc typedefs from a separate `types.xml` file (or files). They can then be placed into JavaScript, used to generate _Google Closure Compiler_ externs and embedded into documentation with _Documentary_. When placed in JS, one of the advantages is that it allows to expand function parameters' properties, so that they are better visible from the IDE:
 
+[[typedef-config.gif|alt=Preview Of The Configure Function]]
+
+The main use of _Typal_ is together with _Documentary_ to insert tables with types' descriptions.
+
 ## On This Page
 
 <a name="table-of-contents"></a>
@@ -12,14 +16,6 @@
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
-</a></p>
-
-[[typedef-config.gif|alt=Preview Of The Configure Function]]
-
-The main use of _Typal_ is together with _Documentary_ to insert tables with types' descriptions.
-
-<p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/1.svg]]
 </a></p>
 
 ## README placement
