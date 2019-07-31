@@ -1,4 +1,4 @@
-The `GIF` rule will inserts a gif animation inside of a `<detail>` block. To highlight the summary with background color, `<code>` should be used instead of back-ticks. [[TOC title link|Tables-Of-Contents##toc-titles]] also work inside the summary.
+The `GIF` rule will inserts a gif animation inside of a `<detail>` block. To highlight the summary with background color, `<code>` should be used instead of back-ticks. [[TOC title link|Tables-Of-Contents#toc-titles]] also work inside the summary.
 
 ```
 %GIF doc.gif
@@ -15,7 +15,8 @@ Click to View: [<code>yarn doc</code>](t)
   </td></tr>
   </table>
 </details>
-<br>
+
+---
 
 The actual html placed in the `README` looks like the one below:
 
