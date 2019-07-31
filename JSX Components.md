@@ -1,4 +1,4 @@
-_Documentary_ lets users define their custom components in the `.documentary` folder both in the project directory and the user's home directory. The components are written using JSX syntax and exported as named functions from `jsx` files. The properties the component receives are extracted from the markdown syntax and passed to the hyperscript constructor (from `preact`).
+_Documentary_ lets users define their custom components in the `.documentary` folder both in the project directory and the user's home directory (`{project}/.documentary/index.jsx` and `~/.documentary/index.jsx` will be imported). The components are written using _JSX_ syntax and exported as named functions from `jsx` files. The properties the component receives are extracted from the markdown syntax and passed to the hyperscript constructor (from _Preact_).
 
 ## On This Page
 
@@ -136,7 +136,8 @@ HELLO WORLD! EXAMPLE !@£
 
 
 
-<a href="doc/shell.gif" title="Open GIF"><img src="doc/language.png" alt="The Shell Component Autosuggestions In Documentary" width="400">
+<a href="shell.gif" title="Open GIF">
+  [[language.png|alt=The Shell Component Autosuggestions In Documentary|width=400]]
 <br>Open Gif
 </a>
 
@@ -239,7 +240,8 @@ This component is used together with _Argufy_ package which keeps arguments to c
 
 ### `<`md2html`>`
 
-Converts the markdown with `_`/`__`/`*`/`**`/<code>`</code> into html. The main use of this widget is to be able to write tables with markdown and avoid having a whitespace at the bottom of the table row:
+Converts the markdown with `_`/`__`/`*`/`**`/<code>`</code>/
+`[link](#link)` into HTML. The main use of this widget is to be able to write tables with markdown and avoid having a whitespace at the bottom of the table row:
 
 ```html
 <table>
