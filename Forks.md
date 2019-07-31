@@ -133,7 +133,9 @@ Runtime error!
 
 ## Caching
 
-The output of forks will be cached in the `.documentary/cache` directory. When compiling documentation, _Documentary_ will check for the presence of cache, check the _mtime_ of the module and if it is the same as cached, analyse module's dependencies to see if any of them had changes (updates to package dependencies' versions, changes to source files). When the cache is matched, no forking will take place and the value will be taken from the saved outputs. To explicitly prevent caching on a particular _FORK_ marker, it should be prefixed with `!`: `%!FORK module arg1 arg2%`. To disable caching across all _forks_, the [`-c`](#disable-cache) option can be passed to the CLI. Even if cache is disabled, the output will be saved so that when _Documentary_ is run next time, the latest known output is placed instantly.
+The output of forks will be cached in the `.documentary/cache` directory. When compiling documentation, _Documentary_ will check for the presence of cache, check the _mtime_ of the module and if it is the same as cached, analyse module's dependencies to see if any of them had changes (updates to package dependencies' versions, changes to source files).
+
+When the cache is matched, no forking will take place and the value will be taken from the saved outputs. To explicitly prevent caching on a particular _FORK_ marker, it should be prefixed with `!`: `%!FORK module arg1 arg2%`. To disable caching across all _forks_, the [`-c`](CLI#disable-cache) option can be passed to the CLI. In this case, even though caching was disabled, the new output will still be written to cache so that when _Documentary_ is run next time, the latest known output is placed instantly.
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/3.svg]]
@@ -141,7 +143,7 @@ The output of forks will be cached in the `.documentary/cache` directory. When c
 
 ## Import/Exports Support
 
-_Documentary_ is able to fork modules that use `import` and `export` without the developer having to write a proxy file that would otherwise require `@babel/register`. It was made possible with _ÀLaMode_ regex-based transpiler that will update the `import/export` statements on-the-fly. If there are any problems while using this feature, it can be disabled with the `_` symbol: `%_FORK module arg1 arg2%`.
+_Documentary_ is able to fork modules that use `import` and `export` without the developer having to write a proxy file that would otherwise require `@babel/register` or other runtime transpilers. It was made possible with a simple [_ÀLaMode_](https://github.com/a-la/alamode) regex-based transpiler that will update the `import/export` statements on-the-fly. If there are any problems while using this feature, it can be disabled with the _plain_ `_` symbol: `%_FORK module arg1 arg2%`.
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/4.svg]]
@@ -155,6 +157,22 @@ With the <kbd>/</kbd> prefix in the FORK command, all absolute paths that contai
 %/FORKERR-table example/print-table%
 ```
 
-<p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/5.svg]]
-</a></p>
+This can help with documenting errors or other code that prints absolute paths in a nimble way.
+
+```js
+example/fork/absolute.js:1
+(function (exports, require, module, __filename, __dirname) { throw new Error('test')
+                                                              ^
+
+Error: test
+    at Object.<anonymous> (example/fork/absolute.js:1:69)
+    at Module._compile (module.js:653:30)
+    at Module.p._compile (node_modules/alamode/compile/depack.js:49:18)
+    at Module._extensions..js (module.js:664:10)
+    at Object.k.(anonymous function).y._extensions.(anonymous function) [as .js] (node_modules/alamode/compile/depack.js:51:7)
+    at Module.load (module.js:566:32)
+    at tryModuleLoad (module.js:506:12)
+    at Function.Module._load (module.js:498:3)
+    at Module.require (module.js:597:17)
+    at require (internal/module.js:11:18)
+```
