@@ -72,6 +72,3 @@ The values in the macro need to be separated with `,` which allows to substitute
 |                               Company                                |                     Tag Line                      | Evaluation & Exit |
 | -------------------------------------------------------------------- | ------------------------------------------------- | ----------------- |
 | <a href="https://vwo.com">[[images/logos/vwo.png\|alt=VWO Logo]]</a> | A/B Testing and Conversion Optimization Platform™ | $10m, 2018        |
-<p align="center"><a href="#table-of-contents">
-  [[/.documentary/section-breaks/1.svg]]
-</a></p>
