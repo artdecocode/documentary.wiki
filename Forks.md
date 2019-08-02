@@ -203,7 +203,11 @@ The `<fork>` component is the same as the `%FORK%` marker, but it offers extende
 If the fork interacts with the _CLI_ via the `stdin` interface, it is possible to write answers which will be entered when the fork's output (either `stdout` or `stderr`) is matched against the regular expression given in the answer.
 
 _For example, the following README can be written:_
-```markdown
+```html
+<h2>Running the program</h2>
+
+When you run the program, it will ask for your confirmation.
+
 <fork lang="js">
   <answer regex="Are you sure">yes</answer>
   <answer regex="Please confirm">no</answer>
