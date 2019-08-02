@@ -15,6 +15,8 @@ Listing [[examples|Embed-Examples]] and forking source code in documentation, gi
 - [Caching](#caching)
 - [Import/Exports Support](#importexports-support)
 - [Replace Absolute Paths](#replace-absolute-paths)
+- [`<fork>`](#fork)
+- [CLI Answers](#cli-answers)
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
@@ -177,3 +179,71 @@ Error: test
     at startup (bootstrap_node.js:204:16)
     at bootstrap_node.js:625:3
 ```
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/5.svg]]
+</a></p>
+
+## `<fork>`
+
+The `<fork>` component is the same as the `%FORK%` marker, but it offers extended functionality. The optional properties described above are specified in the arguments, and the location of the fork module is passed a a child.
+
+```jsx
+<fork nocache plain relative stderr lang="js">
+  module/location/run.js
+</fork>
+```
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/6.svg]]
+</a></p>
+
+## CLI Answers
+
+If the fork interacts with the _CLI_ via the `stdin` interface, it is possible to write answers which will be entered when the fork's output (either `stdout` or `stderr`) is matched against the regular expression given in the answer.
+
+_For example, the following README can be written:_
+```markdown
+<fork lang="js">
+  <answer regex="Are you sure">yes</answer>
+  <answer regex="Please confirm">no</answer>
+  <answer stderr regex="STDERR">documentary 123</answer>
+  test/fixture/fork-comp.js
+</fork>
+```
+
+_And this is the source code of the fork:_
+```js
+import askQuestions from 'reloquent'
+import { createInterface } from 'readline'
+
+(async () => {
+  const res = await askQuestions({
+    'a': 'Are you sure?',
+    'b': 'Please confirm',
+  })
+  console.log(res)
+  const i = createInterface({
+    input: process.stdin,
+    output: process.stderr,
+  })
+  i.question('STDERR question: ', (answer) => {
+    console.log(answer)
+    i.close()
+    process.exit()
+  })
+})()
+```
+
+The output:
+
+```js
+Are you sure? yes
+Please confirm: no
+{ a: 'yes', b: 'no' }
+documentary 123
+```
+
+Above, both answers to stdout are printed, and the answer to stderr, however because it is the fork of STDOUT only, stderr questions and user-supplied answer to it is not shown.
+
+> At the moment, the answers are not cached, so if they change, documentation must be compiled again with `-c` (or `plain` argument).
