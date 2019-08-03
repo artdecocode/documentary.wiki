@@ -16,6 +16,7 @@ Listing [[examples|Embed-Examples]] and forking source code in documentation, gi
 - [Import/Exports Support](#importexports-support)
 - [Replace Absolute Paths](#replace-absolute-paths)
 - [`<fork>`](#fork)
+- [Env Variables](#env-variables)
 - [CLI Answers](#cli-answers)
 
 <p align="center"><a href="#table-of-contents">
@@ -189,7 +190,8 @@ Error: test
 The `<fork>` component is the same as the `%FORK%` marker, but it offers extended functionality. The optional properties described above on this page are specified in the arguments, and the location of the fork module is passed as a child.
 
 ```jsx
-<fork nocache plain relative stderr lang="js">
+<fork nocache plain relative stderr lang="js" 
+  env="ENV_VAR=testing SECRET_KEY=hello-world">
   module/location/run.js
 </fork>
 ```
@@ -197,6 +199,10 @@ The `<fork>` component is the same as the `%FORK%` marker, but it offers extende
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/6.svg]]
 </a></p>
+
+## Env Variables
+
+All environment variables will be inherited from the _Documentary_ process. Additional variables can be passed in the `env` argument, which is only available for the `<fork>` component and not the `%FORK%` marker. The variables will be split by white space, and the key-value pairs will be split by `=`. It's not possible to specify values with `=` in them at the moment.
 
 ## CLI Answers
 
