@@ -204,6 +204,10 @@ The `<fork>` component is the same as the `%FORK%` marker, but it offers extende
 
 All environment variables will be inherited from the _Documentary_ process. Additional variables can be passed in the `env` argument, which is only available for the `<fork>` component and not the `%FORK%` marker. The variables will be split by white space, and the key-value pairs will be split by `=`. It's not possible to specify values with `=` in them at the moment.
 
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/7.svg]]
+</a></p>
+
 ## CLI Answers
 
 If the fork interacts with the _CLI_ via the `stdin` interface, it is possible to write answers which will be entered when the fork's output (either `stdout` or `stderr`) is matched against the regular expression given in the answer.
