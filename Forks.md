@@ -202,7 +202,7 @@ The `<fork>` component is the same as the `%FORK%` marker, but it offers extende
 
 ## Env Variables
 
-All environment variables will be inherited from the _Documentary_ process. Additional variables can be passed in the `env` argument, which is only available for the `<fork>` component and not the `%FORK%` marker. The variables will be split by white space, and the key-value pairs will be split by `=`. It's not possible to specify values with `=` in them at the moment.
+All environment variables will be inherited from the _Documentary_ process. Additional variables can be passed in the `env` argument, which is only available for the `<fork>` component and not the `%FORK%` marker. The variables will be split by whitespace, and the key-value pairs will be split by `=`. It's not possible to specify values with `=` in them at the moment.
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/7.svg]]
