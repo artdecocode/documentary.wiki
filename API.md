@@ -53,7 +53,7 @@ when `skipLevelOne` is set to `false`.
 </table>
 
 
-## `constructor(`<br/>&nbsp;&nbsp;`config?: {`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`skipLevelOne?: boolean = true,`<br/>&nbsp;&nbsp;`},`<br/>`): Toc`
+## <code><ins>constructor</ins>(</code><sup><br/>&nbsp;&nbsp;`config?: {`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`skipLevelOne?: boolean = true,`<br/>&nbsp;&nbsp;`},`<br/></sup><code>): <i>Toc</i></code>
 
 Create a new instance of a `Toc` stream.
 
