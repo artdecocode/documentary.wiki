@@ -4,7 +4,7 @@ For object types, each value is an array which contains the property type and it
 
 The last item in the argument array is used when the argument is an object and is a short name to be place in the table of contents (so that a complex object can be referenced to its type).
 
-### <code>async <ins>runSoftware</ins>(</code><sup><br/>&nbsp;&nbsp;`path: string,`<br/>&nbsp;&nbsp;`config: {`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`View: Container,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`actions: object,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`static?: boolean = true,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`render?: function,`<br/>&nbsp;&nbsp;`},`<br/></sup><code>): <i>string</i></code>
+### <details><summary><code>async <ins>runSoftware</ins>(</summary></code><sup><br/>&nbsp;&nbsp;`path: string,`<br/>&nbsp;&nbsp;`config: {`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`View: Container,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`actions: object,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`static?: boolean = true,`<br/>&nbsp;&nbsp;&nbsp;&nbsp;`render?: function,`<br/>&nbsp;&nbsp;`},`<br/></sup><code>): <i>string</i></code></details>
 
 Generated from
 
@@ -22,7 +22,7 @@ Generated from
 ```
 ````
 
-### <code>async <ins>runSoftware</ins>(</code><sup><br/>&nbsp;&nbsp;`path: string,`<br/></sup><code>): <i>void</i></code>
+### <details><summary><code>async <ins>runSoftware</ins>(</summary></code><sup><br/>&nbsp;&nbsp;`path: string,`<br/></sup><code>): <i>void</i></code></details>
 
 Generated from
 
@@ -34,7 +34,7 @@ Generated from
 ```
 ````
 
-### <code><ins>runSoftware</ins>(): <i>string</i></code>
+### <details><summary><code><ins>runSoftware</ins>(</summary>): <i>string</i></code></details>
 
 Generated from
 
@@ -44,7 +44,7 @@ Generated from
 ````
 
 
-### <code><ins>runSoftware</ins>(): <i>void</i></code>
+### <details><summary><code><ins>runSoftware</ins>(</summary>): <i>void</i></code></details>
 
 Generated from
 
