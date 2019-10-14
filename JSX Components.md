@@ -125,15 +125,13 @@ Then, _Documentary_'s components will be available when pressing CMD + SPACE in 
 </shell>
 ```
 
-
-```sh
+```console
 $ echo "HELLO WORLD!" "EXAMPLE !@£"
 ```
 
 ```fs
 HELLO WORLD! EXAMPLE !@£
 ```
-
 
 
 <a href="shell.gif" title="Open GIF">
@@ -184,13 +182,14 @@ $ {command}
 
 __<a name="type-shellprops">`ShellProps`</a>__: Options for the Shell component. TODO: pass options.
 
-|   Name   |       Type       |                                                                                                Description                                                                                                | Default |
-| -------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| command  | <em>string</em>  | The command to execute using the `child_process`. If the command is not passed, the children will be used to pass to `exec`, e.g., `(echo abc; sleep 1; echo def; sleep 1; echo ghi) \| node consume.js`. | -       |
-| language | <em>string</em>  | The markdown language of the output.                                                                                                                                                                      | `sh`    |
-| err      | <em>boolean</em> | Whether to print STDERR instead of STDOUT (todo: make print both).                                                                                                                                        | `false` |
-| children | <em>string</em>  | The arguments to the program each on new line.                                                                                                                                                            | -       |
-| noTrim   | <em>boolean</em> | Whether to disable trim before printing the output.                                                                                                                                                       | `false` |
+|   Name    |       Type       |                                                                                                Description                                                                                                | Default |
+| --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| command   | <em>string</em>  | The command to execute using the `child_process`. If the command is not passed, the children will be used to pass to `exec`, e.g., `(echo abc; sleep 1; echo def; sleep 1; echo ghi) \| node consume.js`. | -       |
+| language  | <em>string</em>  | The markdown language of the output.                                                                                                                                                                      | `sh`    |
+| err       | <em>boolean</em> | Whether to print STDERR instead of STDOUT (todo: make print both).                                                                                                                                        | `false` |
+| children  | <em>string</em>  | The arguments to the program each on new line.                                                                                                                                                            | -       |
+| noTrim    | <em>boolean</em> | Whether to disable trim before printing the output.                                                                                                                                                       | `false` |
+| noconsole | <em>boolean</em> | Do not print the console block.                                                                                                                                                                           | `false` |
 
 If the command is not passed, the children will be read and executed by the `child_process`._exec_ method. For example, with the following simple receiver:
 
@@ -211,7 +210,7 @@ The _shell_ component can be used to print output of a complex unix expression. 
 <tr/>
 <tr><td>
 
-```sh
+```console
 $ (echo abc; sleep 1; echo def; sleep 1; echo ghi) | node test/fixture/node
 ```
 
@@ -222,7 +221,6 @@ def
 
 ghi
 ```
-
 </th></td>
 </table>
 
