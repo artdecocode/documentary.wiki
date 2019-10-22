@@ -10,6 +10,7 @@ _Documentary_ lets users define their custom components in the `.documentary` fo
   * [`<`shell command?=""`>`](#shell-command)
   * [`<`argufy`>`](#argufy)
   * [`<`md2html`>`](#md2html)
+  * [`<`java`>`](#java)
 
 <p align="center"><a href="#table-of-contents">
   [[/.documentary/section-breaks/0.svg]]
@@ -126,7 +127,7 @@ Then, _Documentary_'s components will be available when pressing CMD + SPACE in 
 ```
 
 ```console
-$ echo "HELLO WORLD!" "EXAMPLE !@£"
+user:~$ echo "HELLO WORLD!" "EXAMPLE !@£"
 ```
 
 ```fs
@@ -211,7 +212,7 @@ The _shell_ component can be used to print output of a complex unix expression. 
 <tr><td>
 
 ```console
-$ (echo abc; sleep 1; echo def; sleep 1; echo ghi) | node test/fixture/node
+user:~$ (echo abc; sleep 1; echo def; sleep 1; echo ghi) | node test/fixture/node
 ```
 
 ```sh
@@ -265,3 +266,124 @@ Converts the markdown with `_`/`__`/`*`/`**`/<code>`</code>/
 <code>Markdown 2 HTML</code>: <em>the text</em> has been updated with the <strong>md2html</strong> component.
 </td></tr>
 </table>
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/6.svg|width=20]]
+</a></p>
+
+### `<`java`>`
+
+The _Java_ component allow to execute a Java process. The `jar` argument will set the `-jar` option, and all found arguments in the inner code block will be split by whitespace and passed to the process. The cache will be formed based on all arguments that can be resolved to paths on the filesystem, so that the program won't have to be rerun when nothing had changed.
+
+__<a name="type-javaprops">`JavaProps`</a>__: Options for Java.
+<table>
+ <thead><tr>
+  <th>Name</th>
+  <th>Type &amp; Description</th>
+  <th>Default</th>
+ </tr></thead>
+ <tr>
+  <td rowSpan="3" align="center">jar</td>
+  <td><em>string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   The JAR file to execute.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">lang</td>
+  <td><em>string</em></td>
+  <td rowSpan="3"><code>sh</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   The markdown language of the output.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">stderr</td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Whether to print STDERR instead of STDOUT.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">children</td>
+  <td><em>string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   The arguments to the program, separated by whitespace. <code>--arg "one arg"</code> not currently supported.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">notrim</td>
+  <td><em>boolean</em></td>
+  <td rowSpan="3"><code>false</code></td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+   Whether to disable trim before printing the output.
+  </td>
+ </tr>
+ <tr>
+  <td rowSpan="3" align="center">console</td>
+  <td><em>string</em></td>
+  <td rowSpan="3">-</td>
+ </tr>
+ <tr></tr>
+ <tr>
+  <td>
+
+Print the console block (with user name set to the value of this property) before the result block in form of
+
+```console
+console-name:~$ java -jar lib.jar --arg1 --argN data
+```
+  </td>
+ </tr>
+</table>
+
+When printing a shell command using console, new lines will be wrapped at `DOCUMENTARY_MAX_COLUMNS` env variable, which is set to _87_ by default. This can be changed to a lesser value when compiling Wiki documentation, for example.
+
+```html
+<java jar="path-to-jar.jar" console="doc-wiki" lang="css">
+  --argument optionsA --pretty-print
+</java>
+```
+
+<table>
+<tr><th>Java Result</th></tr>
+<tr/>
+<tr><td>
+
+```console
+doc-wiki:~$ java -jar closure-stylesheets.jar --pretty-print \
+> example/example.css
+```
+
+```css
+.left_hand_nav {
+  position: absolute;
+  width: 180px;
+  padding: 3px;
+}
+.content {
+  position: absolute;
+  margin-left: 186px;
+}
+```
+</th></td>
+</table>
+
