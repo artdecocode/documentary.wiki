@@ -73,11 +73,9 @@ The result will be rendered HTML:
       <a href="https://www.technation.sucks">
         <img src="https://raw.githubusercontent.com/artdecoweb/www.technation.sucks/master/anim.gif"
           alt="Tech Nation Visa Sucks">
-      </a>
-      <br>
+      </a><br>
       Sponsored by 
-      <a href="https://www.technation.sucks">Tech Nation Visa Sucks</a>
-      .
+      <a href="https://www.technation.sucks">Tech Nation Visa Sucks</a>.
     </td>
   </tr>
   <tr><td>
