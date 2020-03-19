@@ -87,5 +87,5 @@ import { createReadStream } from 'fs'
 ```
 
 <div align="center"><a href="#table-of-contents">
-  <img src="/.documentary/section-breaks/0.svg">
+  [[/.documentary/section-breaks/0.svg]]
 </a></div>
